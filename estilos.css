@@ -1,0 +1,201 @@
+/* ===========================
+   Reset básico
+   =========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Asegura que padding y border no rompan el layout */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5; /* Fondo gris claro */
+  color: #333; /* Texto principal */
+}
+
+/* ===========================
+   Header y navegación
+   =========================== */
+.header {
+  background-color: #004080; /* Azul corporativo */
+  color: #fff;
+  padding: 10px 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+.brand {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo {
+  height: 30px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-list a {
+  color: #fff;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+
+.nav-list a.active,
+.nav-list a:hover {
+  background-color: #0066cc; /* Azul más claro al pasar el mouse */
+  border-radius: 4px;
+}
+
+/* ===========================
+   Contenedor principal
+   =========================== */
+.container {
+  width: 90%;
+  margin: 20px auto;
+}
+
+/* ===========================
+   Mensajes de estado
+   =========================== */
+.msg {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.msg-ok {
+  background-color: #d4edda; /* Verde claro */
+  color: #155724; /* Verde oscuro */
+}
+
+.msg-err {
+  background-color: #f8d7da; /* Rojo claro */
+  color: #721c24; /* Rojo oscuro */
+}
+
+/* ===========================
+   Cards de habitaciones
+   =========================== */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+/* ===========================
+   Botones
+   =========================== */
+.btn {
+  display: inline-block;
+  padding: 6px 12px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 0.9em;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #004080;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #0066cc;
+}
+
+.btn-outline {
+  border: 1px solid #004080;
+  color: #004080;
+  background-color: transparent;
+}
+
+.btn-outline:hover {
+  background-color: #004080;
+  color: #fff;
+}
+
+.btn-danger {
+  background-color: #cc0000;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background-color: #ff3333;
+}
+
+/* ===========================
+   Formularios
+   =========================== */
+.form-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  max-width: 400px;
+  margin: auto;
+}
+
+.form-card label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form-card input,
+.form-card select {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+/* ===========================
+   Footer
+   =========================== */
+.footer {
+  background-color: #004080;
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 30px;
+}
